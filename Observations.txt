@@ -1,0 +1,20 @@
+It fails to recognize number plates with fancy or unusual fonts.
+
+Sometimes it detects other things as number plates, like a rectangle white paper on the window.
+
+In some images, due to lighting of lights, program failed to detect the number plate.
+
+Develop a function to consider another cords if number plate do not get detected.
+
+Develop a different validation function that if first 3 or 4 positions are letters then remove the left most and keep only 2.
+
+Develop a function, if last 3 positions are digits then their left most must be a digit.
+
+Make a list of all state codes of India and then verify number plates.
+
+
+
+
+
+
+Ask  it required to extract number plate from partially visible plates.
